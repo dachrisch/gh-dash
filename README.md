@@ -14,20 +14,20 @@ Auto-generated overview of repositories tagged with `gh-dash`.
         </a>
       </p>
       <div style="margin-top: 10px;">
-        <a href="https://github.com/bumbleflies/live/commits/master"><img src="https://img.shields.io/badge/commit-4h-green?style=flat-square" alt="commit"></a> ˙ <a href="https://github.com/bumbleflies/live/pulls"><img src="https://img.shields.io/github/issues-pr/bumbleflies/live?label=prs&style=flat-square" alt="prs"></a> <img src="https://img.shields.io/badge/4h-gray?style=flat-square" alt="pr-age"><br>
-        <a href="https://github.com/bumbleflies/live/releases"><img src="https://img.shields.io/badge/release-live--v0.8.57-blue?style=flat-square" alt="release"></a> <img src="https://img.shields.io/badge/4h-gray?style=flat-square" alt="release-age">
+        <a href="https://github.com/bumbleflies/live/commits/master"><img src="https://img.shields.io/badge/commit-9h-green?style=flat-square" alt="commit"></a> ˙ <a href="https://github.com/bumbleflies/live/pulls"><img src="https://img.shields.io/github/issues-pr/bumbleflies/live?label=prs&style=flat-square" alt="prs"></a> <img src="https://img.shields.io/badge/9h-gray?style=flat-square" alt="pr-age"><br>
+        <a href="https://github.com/bumbleflies/live/releases"><img src="https://img.shields.io/badge/release-live--v0.8.57-blue?style=flat-square" alt="release"></a> <img src="https://img.shields.io/badge/9h-gray?style=flat-square" alt="release-age">
       </div>
     </td>
     <td width="50%" align="left" valign="top" style="border: 1px solid #30363d; border-radius: 6px; padding: 12px;">
       <a href="https://github.com/bumbleflies/web"><b>bumbleflies/web</b></a><br>
       <hr style="border: 0; border-top: 1px solid #30363d; margin: 8px 0;">
       <p style="margin: 12px 0;">
-        <a href="https://github.com/bumbleflies/web/pull/336">
-          <img src="https://img.shields.io/badge/ACTION-RESOLVE CONFLICTS-red?style=for-the-badge" alt="action">
+        <a href="https://github.com/bumbleflies/web">
+          <img src="https://img.shields.io/badge/ACTION-ALL DONE-green?style=for-the-badge" alt="action">
         </a>
       </p>
       <div style="margin-top: 10px;">
-        <a href="https://github.com/bumbleflies/web/commits/master"><img src="https://img.shields.io/badge/commit-10h-green?style=flat-square" alt="commit"></a> ˙ <a href="https://github.com/bumbleflies/web/pulls"><img src="https://img.shields.io/github/issues-pr/bumbleflies/web?label=prs&style=flat-square" alt="prs"></a> <img src="https://img.shields.io/badge/10h-gray?style=flat-square" alt="pr-age"><br>
+        <a href="https://github.com/bumbleflies/web/commits/master"><img src="https://img.shields.io/badge/commit-3m-green?style=flat-square" alt="commit"></a> ˙ <a href="https://github.com/bumbleflies/web/pulls"><img src="https://img.shields.io/github/issues-pr/bumbleflies/web?label=prs&style=flat-square" alt="prs"></a> <img src="https://img.shields.io/badge/15h-gray?style=flat-square" alt="pr-age"><br>
         <a href="https://github.com/bumbleflies/web/releases"><img src="https://img.shields.io/badge/release-none-gray?style=flat-square" alt="release"></a>
       </div>
     </td>
@@ -42,8 +42,8 @@ Auto-generated overview of repositories tagged with `gh-dash`.
         </a>
       </p>
       <div style="margin-top: 10px;">
-        <a href="https://github.com/bumbleflies/edu/commits/master"><img src="https://img.shields.io/badge/commit-12h-green?style=flat-square" alt="commit"></a> ˙ <a href="https://github.com/bumbleflies/edu/pulls"><img src="https://img.shields.io/github/issues-pr/bumbleflies/edu?label=prs&style=flat-square" alt="prs"></a> <img src="https://img.shields.io/badge/12h-gray?style=flat-square" alt="pr-age"><br>
-        <a href="https://github.com/bumbleflies/edu/releases"><img src="https://img.shields.io/badge/release-edu--v0.22.22-blue?style=flat-square" alt="release"></a> <img src="https://img.shields.io/badge/12h-gray?style=flat-square" alt="release-age">
+        <a href="https://github.com/bumbleflies/edu/commits/master"><img src="https://img.shields.io/badge/commit-17h-green?style=flat-square" alt="commit"></a> ˙ <a href="https://github.com/bumbleflies/edu/pulls"><img src="https://img.shields.io/github/issues-pr/bumbleflies/edu?label=prs&style=flat-square" alt="prs"></a> <img src="https://img.shields.io/badge/17h-gray?style=flat-square" alt="pr-age"><br>
+        <a href="https://github.com/bumbleflies/edu/releases"><img src="https://img.shields.io/badge/release-edu--v0.22.22-blue?style=flat-square" alt="release"></a> <img src="https://img.shields.io/badge/17h-gray?style=flat-square" alt="release-age">
       </div>
     </td>
     <td width="50%" align="left" valign="top" style="border: 1px solid #30363d; border-radius: 6px; padding: 12px;">
@@ -55,7 +55,7 @@ Auto-generated overview of repositories tagged with `gh-dash`.
         </a>
       </p>
       <div style="margin-top: 10px;">
-        <a href="https://github.com/bumbleflies/bricksnbytes/commits/master"><img src="https://img.shields.io/badge/commit-12h-green?style=flat-square" alt="commit"></a> ˙ <a href="https://github.com/bumbleflies/bricksnbytes/pulls"><img src="https://img.shields.io/github/issues-pr/bumbleflies/bricksnbytes?label=prs&style=flat-square" alt="prs"></a> <img src="https://img.shields.io/badge/16h-gray?style=flat-square" alt="pr-age"><br>
+        <a href="https://github.com/bumbleflies/bricksnbytes/commits/master"><img src="https://img.shields.io/badge/commit-17h-green?style=flat-square" alt="commit"></a> ˙ <a href="https://github.com/bumbleflies/bricksnbytes/pulls"><img src="https://img.shields.io/github/issues-pr/bumbleflies/bricksnbytes?label=prs&style=flat-square" alt="prs"></a> <img src="https://img.shields.io/badge/22h-gray?style=flat-square" alt="pr-age"><br>
         <a href="https://github.com/bumbleflies/bricksnbytes/releases"><img src="https://img.shields.io/badge/release-none-gray?style=flat-square" alt="release"></a>
       </div>
     </td>
@@ -70,21 +70,21 @@ Auto-generated overview of repositories tagged with `gh-dash`.
         </a>
       </p>
       <div style="margin-top: 10px;">
-        <a href="https://github.com/bumbleflies/queen/commits/master"><img src="https://img.shields.io/badge/commit-16h-green?style=flat-square" alt="commit"></a> ˙ <a href="https://github.com/bumbleflies/queen/pulls"><img src="https://img.shields.io/github/issues-pr/bumbleflies/queen?label=prs&style=flat-square" alt="prs"></a> <img src="https://img.shields.io/badge/16h-gray?style=flat-square" alt="pr-age"><br>
-        <a href="https://github.com/bumbleflies/queen/releases"><img src="https://img.shields.io/badge/release-queen--v0.39.63-blue?style=flat-square" alt="release"></a> <img src="https://img.shields.io/badge/16h-gray?style=flat-square" alt="release-age">
+        <a href="https://github.com/bumbleflies/queen/commits/master"><img src="https://img.shields.io/badge/commit-22h-green?style=flat-square" alt="commit"></a> ˙ <a href="https://github.com/bumbleflies/queen/pulls"><img src="https://img.shields.io/github/issues-pr/bumbleflies/queen?label=prs&style=flat-square" alt="prs"></a> <img src="https://img.shields.io/badge/22h-gray?style=flat-square" alt="pr-age"><br>
+        <a href="https://github.com/bumbleflies/queen/releases"><img src="https://img.shields.io/badge/release-queen--v0.39.63-blue?style=flat-square" alt="release"></a> <img src="https://img.shields.io/badge/22h-gray?style=flat-square" alt="release-age">
       </div>
     </td>
     <td width="50%" align="left" valign="top" style="border: 1px solid #30363d; border-radius: 6px; padding: 12px;">
       <a href="https://github.com/dachrisch/leaguesphere"><b>dachrisch/leaguesphere</b></a><br>
       <hr style="border: 0; border-top: 1px solid #30363d; margin: 8px 0;">
       <p style="margin: 12px 0;">
-        <a href="https://github.com/dachrisch/leaguesphere/pull/3258">
-          <img src="https://img.shields.io/badge/ACTION-RESOLVE CONFLICTS-red?style=for-the-badge" alt="action">
+        <a href="https://github.com/dachrisch/leaguesphere/actions">
+          <img src="https://img.shields.io/badge/ACTION-CI RUNNING-yellow?style=for-the-badge" alt="action">
         </a>
       </p>
       <div style="margin-top: 10px;">
-        <a href="https://github.com/dachrisch/leaguesphere/commits/master"><img src="https://img.shields.io/badge/commit-1m-green?style=flat-square" alt="commit"></a> ˙ <a href="https://github.com/dachrisch/leaguesphere/pulls"><img src="https://img.shields.io/github/issues-pr/dachrisch/leaguesphere?label=prs&style=flat-square" alt="prs"></a> <img src="https://img.shields.io/badge/just%20now-gray?style=flat-square" alt="pr-age"><br>
-        <a href="https://github.com/dachrisch/leaguesphere/releases"><img src="https://img.shields.io/badge/release-v6.37.0-blue?style=flat-square" alt="release"></a> <img src="https://img.shields.io/badge/8h-gray?style=flat-square" alt="release-age">
+        <a href="https://github.com/dachrisch/leaguesphere/commits/master"><img src="https://img.shields.io/badge/commit-3m-green?style=flat-square" alt="commit"></a> ˙ <a href="https://github.com/dachrisch/leaguesphere/pulls"><img src="https://img.shields.io/github/issues-pr/dachrisch/leaguesphere?label=prs&style=flat-square" alt="prs"></a> <img src="https://img.shields.io/badge/36m-gray?style=flat-square" alt="pr-age"><br>
+        <a href="https://github.com/dachrisch/leaguesphere/releases"><img src="https://img.shields.io/badge/release-v6.37.0-blue?style=flat-square" alt="release"></a> <img src="https://img.shields.io/badge/13h-gray?style=flat-square" alt="release-age">
       </div>
     </td>
   </tr>
@@ -98,8 +98,8 @@ Auto-generated overview of repositories tagged with `gh-dash`.
         </a>
       </p>
       <div style="margin-top: 10px;">
-        <a href="https://github.com/dachrisch/platzler-heid/commits/main"><img src="https://img.shields.io/badge/commit-15h-green?style=flat-square" alt="commit"></a> ˙ <a href="https://github.com/dachrisch/platzler-heid/pulls"><img src="https://img.shields.io/github/issues-pr/dachrisch/platzler-heid?label=prs&style=flat-square" alt="prs"></a> <img src="https://img.shields.io/badge/15h-gray?style=flat-square" alt="pr-age"><br>
-        <a href="https://github.com/dachrisch/platzler-heid/releases"><img src="https://img.shields.io/badge/release-v1.6.81-blue?style=flat-square" alt="release"></a> <img src="https://img.shields.io/badge/15h-gray?style=flat-square" alt="release-age">
+        <a href="https://github.com/dachrisch/platzler-heid/commits/main"><img src="https://img.shields.io/badge/commit-20h-green?style=flat-square" alt="commit"></a> ˙ <a href="https://github.com/dachrisch/platzler-heid/pulls"><img src="https://img.shields.io/github/issues-pr/dachrisch/platzler-heid?label=prs&style=flat-square" alt="prs"></a> <img src="https://img.shields.io/badge/20h-gray?style=flat-square" alt="pr-age"><br>
+        <a href="https://github.com/dachrisch/platzler-heid/releases"><img src="https://img.shields.io/badge/release-v1.6.81-blue?style=flat-square" alt="release"></a> <img src="https://img.shields.io/badge/20h-gray?style=flat-square" alt="release-age">
       </div>
     </td>
     <td width="50%" align="left" valign="top" style="border: 1px solid #30363d; border-radius: 6px; padding: 12px;">
@@ -111,8 +111,8 @@ Auto-generated overview of repositories tagged with `gh-dash`.
         </a>
       </p>
       <div style="margin-top: 10px;">
-        <a href="https://github.com/dachrisch/groceries-order-tracking/commits/master"><img src="https://img.shields.io/badge/commit-11h-green?style=flat-square" alt="commit"></a> ˙ <a href="https://github.com/dachrisch/groceries-order-tracking/pulls"><img src="https://img.shields.io/github/issues-pr/dachrisch/groceries-order-tracking?label=prs&style=flat-square" alt="prs"></a> <img src="https://img.shields.io/badge/11h-gray?style=flat-square" alt="pr-age"><br>
-        <a href="https://github.com/dachrisch/groceries-order-tracking/releases"><img src="https://img.shields.io/badge/release-v1.18.22-blue?style=flat-square" alt="release"></a> <img src="https://img.shields.io/badge/16h-gray?style=flat-square" alt="release-age">
+        <a href="https://github.com/dachrisch/groceries-order-tracking/commits/master"><img src="https://img.shields.io/badge/commit-17h-green?style=flat-square" alt="commit"></a> ˙ <a href="https://github.com/dachrisch/groceries-order-tracking/pulls"><img src="https://img.shields.io/github/issues-pr/dachrisch/groceries-order-tracking?label=prs&style=flat-square" alt="prs"></a> <img src="https://img.shields.io/badge/17h-gray?style=flat-square" alt="pr-age"><br>
+        <a href="https://github.com/dachrisch/groceries-order-tracking/releases"><img src="https://img.shields.io/badge/release-v1.18.22-blue?style=flat-square" alt="release"></a> <img src="https://img.shields.io/badge/22h-gray?style=flat-square" alt="release-age">
       </div>
     </td>
   </tr>
@@ -126,7 +126,7 @@ Auto-generated overview of repositories tagged with `gh-dash`.
         </a>
       </p>
       <div style="margin-top: 10px;">
-        <a href="https://github.com/dachrisch/sproutlings/commits/master"><img src="https://img.shields.io/badge/commit-18h-green?style=flat-square" alt="commit"></a> ˙ <a href="https://github.com/dachrisch/sproutlings/pulls"><img src="https://img.shields.io/github/issues-pr/dachrisch/sproutlings?label=prs&style=flat-square" alt="prs"></a> <img src="https://img.shields.io/badge/18h-gray?style=flat-square" alt="pr-age"><br>
+        <a href="https://github.com/dachrisch/sproutlings/commits/master"><img src="https://img.shields.io/badge/commit-23h-green?style=flat-square" alt="commit"></a> ˙ <a href="https://github.com/dachrisch/sproutlings/pulls"><img src="https://img.shields.io/github/issues-pr/dachrisch/sproutlings?label=prs&style=flat-square" alt="prs"></a> <img src="https://img.shields.io/badge/23h-gray?style=flat-square" alt="pr-age"><br>
         <a href="https://github.com/dachrisch/sproutlings/releases"><img src="https://img.shields.io/badge/release-v1.8.23-blue?style=flat-square" alt="release"></a> <img src="https://img.shields.io/badge/1d-gray?style=flat-square" alt="release-age">
       </div>
     </td>
@@ -139,8 +139,8 @@ Auto-generated overview of repositories tagged with `gh-dash`.
         </a>
       </p>
       <div style="margin-top: 10px;">
-        <a href="https://github.com/dachrisch/energy.consumption/commits/main"><img src="https://img.shields.io/badge/commit-19h-green?style=flat-square" alt="commit"></a> ˙ <a href="https://github.com/dachrisch/energy.consumption/pulls"><img src="https://img.shields.io/github/issues-pr/dachrisch/energy.consumption?label=prs&style=flat-square" alt="prs"></a> <img src="https://img.shields.io/badge/19h-gray?style=flat-square" alt="pr-age"><br>
-        <a href="https://github.com/dachrisch/energy.consumption/releases"><img src="https://img.shields.io/badge/release-v3.25.54-blue?style=flat-square" alt="release"></a> <img src="https://img.shields.io/badge/19h-gray?style=flat-square" alt="release-age">
+        <a href="https://github.com/dachrisch/energy.consumption/commits/main"><img src="https://img.shields.io/badge/commit-1d-green?style=flat-square" alt="commit"></a> ˙ <a href="https://github.com/dachrisch/energy.consumption/pulls"><img src="https://img.shields.io/github/issues-pr/dachrisch/energy.consumption?label=prs&style=flat-square" alt="prs"></a> <img src="https://img.shields.io/badge/1d-gray?style=flat-square" alt="pr-age"><br>
+        <a href="https://github.com/dachrisch/energy.consumption/releases"><img src="https://img.shields.io/badge/release-v3.25.54-blue?style=flat-square" alt="release"></a> <img src="https://img.shields.io/badge/1d-gray?style=flat-square" alt="release-age">
       </div>
     </td>
   </tr>
@@ -154,8 +154,8 @@ Auto-generated overview of repositories tagged with `gh-dash`.
         </a>
       </p>
       <div style="margin-top: 10px;">
-        <a href="https://github.com/dachrisch/league.finance/commits/master"><img src="https://img.shields.io/badge/commit-19h-green?style=flat-square" alt="commit"></a> ˙ <a href="https://github.com/dachrisch/league.finance/pulls"><img src="https://img.shields.io/github/issues-pr/dachrisch/league.finance?label=prs&style=flat-square" alt="prs"></a> <img src="https://img.shields.io/badge/19h-gray?style=flat-square" alt="pr-age"><br>
-        <a href="https://github.com/dachrisch/league.finance/releases"><img src="https://img.shields.io/badge/release-v0.13.33-blue?style=flat-square" alt="release"></a> <img src="https://img.shields.io/badge/19h-gray?style=flat-square" alt="release-age">
+        <a href="https://github.com/dachrisch/league.finance/commits/master"><img src="https://img.shields.io/badge/commit-1d-green?style=flat-square" alt="commit"></a> ˙ <a href="https://github.com/dachrisch/league.finance/pulls"><img src="https://img.shields.io/github/issues-pr/dachrisch/league.finance?label=prs&style=flat-square" alt="prs"></a> <img src="https://img.shields.io/badge/1d-gray?style=flat-square" alt="pr-age"><br>
+        <a href="https://github.com/dachrisch/league.finance/releases"><img src="https://img.shields.io/badge/release-v0.13.33-blue?style=flat-square" alt="release"></a> <img src="https://img.shields.io/badge/1d-gray?style=flat-square" alt="release-age">
       </div>
     </td>
     <td width="50%" align="left" valign="top" style="border: 1px solid #30363d; border-radius: 6px; padding: 12px;">
@@ -167,8 +167,8 @@ Auto-generated overview of repositories tagged with `gh-dash`.
         </a>
       </p>
       <div style="margin-top: 10px;">
-        <a href="https://github.com/dachrisch/ai-job-search/commits/master"><img src="https://img.shields.io/badge/commit-1d-green?style=flat-square" alt="commit"></a> ˙ <a href="https://github.com/dachrisch/ai-job-search/pulls"><img src="https://img.shields.io/github/issues-pr/dachrisch/ai-job-search?label=prs&style=flat-square" alt="prs"></a> <img src="https://img.shields.io/badge/3d-gray?style=flat-square" alt="pr-age"><br>
-        <a href="https://github.com/dachrisch/ai-job-search/releases"><img src="https://img.shields.io/badge/release-v0.12.29-blue?style=flat-square" alt="release"></a> <img src="https://img.shields.io/badge/3d-gray?style=flat-square" alt="release-age">
+        <a href="https://github.com/dachrisch/ai-job-search/commits/master"><img src="https://img.shields.io/badge/commit-1d-green?style=flat-square" alt="commit"></a> ˙ <a href="https://github.com/dachrisch/ai-job-search/pulls"><img src="https://img.shields.io/github/issues-pr/dachrisch/ai-job-search?label=prs&style=flat-square" alt="prs"></a> <img src="https://img.shields.io/badge/4d-gray?style=flat-square" alt="pr-age"><br>
+        <a href="https://github.com/dachrisch/ai-job-search/releases"><img src="https://img.shields.io/badge/release-v0.12.29-blue?style=flat-square" alt="release"></a> <img src="https://img.shields.io/badge/4d-gray?style=flat-square" alt="release-age">
       </div>
     </td>
   </tr>
@@ -195,7 +195,7 @@ Auto-generated overview of repositories tagged with `gh-dash`.
         </a>
       </p>
       <div style="margin-top: 10px;">
-        <a href="https://github.com/dachrisch/imoore/commits/main"><img src="https://img.shields.io/badge/commit-9d-green?style=flat-square" alt="commit"></a> ˙ <a href="https://github.com/dachrisch/imoore/pulls"><img src="https://img.shields.io/github/issues-pr/dachrisch/imoore?label=prs&style=flat-square" alt="prs"></a> <img src="https://img.shields.io/badge/11d-gray?style=flat-square" alt="pr-age"><br>
+        <a href="https://github.com/dachrisch/imoore/commits/main"><img src="https://img.shields.io/badge/commit-10d-green?style=flat-square" alt="commit"></a> ˙ <a href="https://github.com/dachrisch/imoore/pulls"><img src="https://img.shields.io/github/issues-pr/dachrisch/imoore?label=prs&style=flat-square" alt="prs"></a> <img src="https://img.shields.io/badge/12d-gray?style=flat-square" alt="pr-age"><br>
         <a href="https://github.com/dachrisch/imoore/releases"><img src="https://img.shields.io/badge/release-none-gray?style=flat-square" alt="release"></a>
       </div>
     </td>
